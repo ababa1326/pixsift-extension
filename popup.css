@@ -17,6 +17,11 @@
   box-sizing: border-box;
 }
 
+/* Author display rules below would otherwise defeat the UA [hidden] style. */
+[hidden] {
+  display: none !important;
+}
+
 html,
 body {
   width: 720px;
