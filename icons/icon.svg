@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PixSift">
+  <rect width="128" height="128" rx="28" fill="#4F46E5"/>
+  <path d="M30 31h68L75 59v25l-22 13V59L30 31Z" fill="#fff"/>
+  <rect x="35" y="70" width="35" height="28" rx="6" fill="#fff" opacity=".92"/>
+  <path d="m41 91 9-10 7 7 6-5 7 8v7H41v-7Z" fill="#4F46E5"/>
+  <circle cx="61" cy="77" r="3.5" fill="#4F46E5"/>
+</svg>
